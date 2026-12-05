@@ -1,0 +1,9 @@
+{
+  "invoice_number": "INV-001",
+  "date": "15/03/2024",
+  "total": null,
+  "tax": null,
+  "subtotal": null,
+  "vendor_nif": null,
+  "customer_nif": null
+}
